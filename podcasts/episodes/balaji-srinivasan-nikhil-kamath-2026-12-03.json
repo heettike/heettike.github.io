@@ -1,0 +1,134 @@
+{
+  "slug": "balaji-srinivasan-nikhil-kamath-2026-12-03",
+  "show": "WTF is Finance (Nikhil Kamath)",
+  "host": "Nikhil Kamath",
+  "guest": "Balaji Srinivasan",
+  "title": "Could India Build Its Own Dubai?",
+  "episode": "Dec 2026",
+  "aired": "2026-12-03",
+  "source_url": "https://www.youtube.com/watch?v=FooIE_R_SHg",
+  "summary": "Balaji argues you shouldn't be only a tree (rooted) or only a bird (mobile): pick the trade-off, and build new cities and eventually countries from an online community, which is the network state. He says Dubai shows an Indian-majority city can be spotless and rich on better software (rules), that India is improving fractally while California decays, and that the real prize is a 'startup city' he can print out of the cloud, as he is doing in Kazakhstan.",
+  "takes": [
+    "Be traditional at home so you can take big risks at work: stability is the base you fly from.",
+    "Dubai won on rules, not geography: a city's value is its software (law), not its hardware (land).",
+    "The West's liberalism on top of the internet gives anarchy; Eastern tradition can balance a decentralizing era.",
+    "Gold, guns and land fail when the state fails; a second passport and portable skills are the real hedge.",
+    "To start a startup city, aggregate the people first, then let landowners bid, then negotiate with government."
+  ],
+  "recommendations": [
+    "Balaji's book The Network State, and ns.com (Network School in Kazakhstan)",
+    "GIFT City in Gujarat as India's working example of a special economic zone",
+    "Singapore and Lee Kuan Yew's synthesis of strong state plus free market",
+    "Norbert Elias on how table manners rebuilt Europe after the Dark Ages (The Civilizing Process)",
+    "Balaji's talk on techno-democracy, and the on-chain Farcaster vote",
+    "rekt.news for tracking crypto hacks",
+    "Idea: a 'B1H' visa for the world to work in India, and mass-producing retatrutide-class drugs"
+  ],
+  "clips": [
+    {
+      "n": 1,
+      "file": "01-tradition-is-the-bedrock-that-lets-you-fly.mp4",
+      "hook": "Be traditional at home so you can fly at work",
+      "at": "1:56:32",
+      "len": "1:10"
+    },
+    {
+      "n": 2,
+      "file": "02-dubai-is-what-an-indian-city-could-be.mp4",
+      "hook": "Dubai proves an Indian-majority city can be spotless",
+      "at": "0:20:39",
+      "len": "1:32"
+    },
+    {
+      "n": 3,
+      "file": "03-india-is-california-in-reverse.mp4",
+      "hook": "India is California in reverse: fractally getting better",
+      "at": "0:18:01",
+      "len": "1:06"
+    },
+    {
+      "n": 4,
+      "file": "04-what-is-a-city-worth.mp4",
+      "hook": "A city is worth trillions: Singapore is about Google plus Apple",
+      "at": "0:22:10",
+      "len": "1:43"
+    },
+    {
+      "n": 5,
+      "file": "05-dubai-won-on-software-not-hardware.mp4",
+      "hook": "Dubai won on software, not hardware",
+      "at": "0:26:31",
+      "len": "1:04"
+    },
+    {
+      "n": 6,
+      "file": "06-buying-land-at-sovereign-scale.mp4",
+      "hook": "Sovereign land is going on sale: UAE paid $34B for Ras El Hekma",
+      "at": "0:28:19",
+      "len": "0:59"
+    },
+    {
+      "n": 7,
+      "file": "07-chinese-control-vs-american-anarchy.mp4",
+      "hook": "Chinese control vs American anarchy: why the West's playbook broke",
+      "at": "0:35:12",
+      "len": "1:55"
+    },
+    {
+      "n": 8,
+      "file": "08-china-is-more-maga-than-maga.mp4",
+      "hook": "China is more MAGA than MAGA",
+      "at": "0:29:48",
+      "len": "0:57"
+    },
+    {
+      "n": 9,
+      "file": "09-god-state-network-and-nnn.mp4",
+      "hook": "God, state, network: polytheist, polystatist, polycoinist",
+      "at": "1:09:58",
+      "len": "2:44"
+    },
+    {
+      "n": 10,
+      "file": "10-startup-city-playbook-aggregate-demand-first.mp4",
+      "hook": "How to start a startup city: aggregate the demand first",
+      "at": "1:24:57",
+      "len": "2:22"
+    },
+    {
+      "n": 11,
+      "file": "11-gold-guns-land-vs-second-passport.mp4",
+      "hook": "Gold, guns and land are the wrong hedge: get a second passport",
+      "at": "1:33:29",
+      "len": "1:32"
+    },
+    {
+      "n": 12,
+      "file": "12-the-subscription-state.mp4",
+      "hook": "The subscription state replaces taxes",
+      "at": "1:36:32",
+      "len": "1:22"
+    },
+    {
+      "n": 13,
+      "file": "13-civility-is-free-table-manners.mp4",
+      "hook": "Civility is free: table manners and cloud manners",
+      "at": "1:48:59",
+      "len": "2:00"
+    },
+    {
+      "n": 14,
+      "file": "14-anyone-can-be-president-of-a-network-state.mp4",
+      "hook": "Anyone can be president of a network state",
+      "at": "1:53:30",
+      "len": "1:00"
+    },
+    {
+      "n": 15,
+      "file": "15-ai-is-the-attack-crypto-is-the-defense.mp4",
+      "hook": "AI is the attack, crypto is the defense",
+      "at": "1:00:53",
+      "len": "1:01"
+    }
+  ]
+}
