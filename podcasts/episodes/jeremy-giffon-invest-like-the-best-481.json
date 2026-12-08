@@ -1,0 +1,44 @@
+{
+  "slug": "jeremy-giffon-invest-like-the-best-481",
+  "show": "Invest Like the Best",
+  "host": "Patrick O'Shaughnessy",
+  "guest": "Jeremy Giffon",
+  "title": "The Billion Dollar PDF",
+  "episode": "EP.481",
+  "aired": "2026-07-07",
+  "source_url": "https://www.youtube.com/watch?v=Y82q5Lw7_8E",
+  "summary": "Giffon argues capital in private markets follows whoever tells the best story (the 'billion dollar PDF'), and that the X timeline is now the global newspaper that prices assets and sets policy. Billionaires are losing status to the 'poster class', all media is entertainment, and software is shifting to compute-heavy, thinner-margin businesses where scale wins.",
+  "takes": [
+    "A fund's real product for its first decade is its narrative, so storytelling is the great filter.",
+    "In volatile times, keep optionality: raise less and keep the cap table clean.",
+    "Treat everything you consume as entertainment, and let friends filter the rest.",
+    "Software's high-gross-margin era ends once you sell compute; scale takes all.",
+    "Amateurs can beat the market more easily than pros, who are boxed in by mandates."
+  ],
+  "recommendations": [
+    "Buffett and Munger as his main investing teachers",
+    "Peter Lynch on why amateurs can beat the market",
+    "Richard Rainwater's one-page thesis rule (plus % of net worth you'd commit)",
+    "Buying big companies at their 200-week moving average",
+    "YouTube as 'the library of Alexandria of our time'",
+    "Old books",
+    "Underrated thinkers: Nick Land, Curtis Yarvin; also Leverage Research"
+  ],
+  "clips": [
+    {"n":1,"file":"01-billion-dollar-pdf.mp4","hook":"Capital follows the billion dollar PDF","at":"0:05:55","len":"1:05"},
+    {"n":2,"file":"02-rainwater-one-page-thesis.mp4","hook":"Rainwater's one-page thesis and the 200-week moving average","at":"1:15:17","len":"1:09"},
+    {"n":3,"file":"03-fund-storytelling-restart-the-clock.mp4","hook":"Storytelling is the great filter for funds","at":"0:01:30","len":"1:25"},
+    {"n":4,"file":"04-cap-table-optionality-in-uncertainty.mp4","hook":"Optionality in the most uncertain time since the internet","at":"0:04:09","len":"1:32"},
+    {"n":5,"file":"05-saas-strings-to-compute-walmart-effect.mp4","hook":"From selling strings to selling compute","at":"0:59:27","len":"2:08"},
+    {"n":6,"file":"06-new-priest-class-billionaires-to-posters.mp4","hook":"The new priest class is posters","at":"0:22:23","len":"1:37"},
+    {"n":7,"file":"07-all-media-is-entertainment.mp4","hook":"All media is entertainment","at":"0:32:27","len":"1:43"},
+    {"n":8,"file":"08-job-descriptions-disqualify-on-purpose.mp4","hook":"Job posts should screen people out","at":"1:17:04","len":"1:35"},
+    {"n":9,"file":"09-can-you-beat-the-market.mp4","hook":"Why amateurs can beat the market","at":"1:02:01","len":"2:02"},
+    {"n":10,"file":"10-underwrite-the-person-looking-up-vs-down.mp4","hook":"Underwrite the person","at":"1:06:15","len":"1:37"},
+    {"n":11,"file":"11-timeline-native-posting-last-meritocracy.mp4","hook":"Posting is the last meritocracy","at":"0:09:32","len":"1:23"},
+    {"n":12,"file":"12-ai-jobs-we-will-invent-new-things.mp4","hook":"AI won't end jobs","at":"0:38:50","len":"2:11"},
+    {"n":13,"file":"13-capital-is-a-sponge-capex-boom.mp4","hook":"Capital is a sponge","at":"0:56:48","len":"2:38"},
+    {"n":14,"file":"14-steward-your-gifts.mp4","hook":"Don't waste your gifts","at":"0:43:01","len":"1:36"},
+    {"n":15,"file":"15-feudal-allocations-spv-landed-gentry.mp4","hook":"Allocations work like feudal land grants","at":"1:09:14","len":"1:34"}
+  ]
+}
